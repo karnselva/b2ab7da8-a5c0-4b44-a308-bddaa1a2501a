@@ -1,0 +1,9 @@
+**/.git
+**/.vs
+**/bin
+**/obj
+**/.github
+TestResults
+.editorconfig
+README.md
+Dockerfile
