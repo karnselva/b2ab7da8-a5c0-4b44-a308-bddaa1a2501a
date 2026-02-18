@@ -1,5 +1,4 @@
 using LIS.Core;
-using Xunit;
 
 namespace LIS.Tests;
 

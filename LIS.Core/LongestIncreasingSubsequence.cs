@@ -1,4 +1,4 @@
-﻿namespace LIS.Core;
+namespace LIS.Core;
 
 /// <summary>
 /// Provides methods for calculating the Longest Increasing Subsequence (LIS).
